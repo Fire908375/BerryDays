@@ -1,0 +1,1 @@
+解压后打开 index.html，或运行 python -m http.server 8000。手机安装需 HTTPS 部署。数据保存在本地，请定期备份，不要公开个人备份。
